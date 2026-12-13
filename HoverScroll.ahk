@@ -25,13 +25,12 @@
 #SingleInstance Force
 SetBatchLines, -1
 
-icl := A_ScriptDir . "\icons2.icl"
+icl := A_ScriptDir . "\icons.icl"
 haveIcons := FileExist(icl)
 
 Menu, Tray, NoStandard
 Menu, Tray, Add, Disabl&e, ToggleActive
 Menu, Tray, Default, Disabl&e
-Menu, Tray, Add, &Reload, DoReload
 Menu, Tray, Add, &About, DoAbout
 Menu, Tray, Add,
 Menu, Tray, Add, E&xit, DoQuit
@@ -66,10 +65,6 @@ ToggleActive:
 		Menu, Tray, Tip, HoverScroll Enabled
 		Menu, Tray, Rename, Enabl&e, Disabl&e
 	}
-return
-
-DoReload:
-	Reload
 return
 
 DoQuit:
