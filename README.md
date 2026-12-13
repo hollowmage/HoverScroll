@@ -9,7 +9,7 @@ Written in AutoHotkey v1 and built for Ŵindows XP.
 Because Linux distros can do it out of the box and clicking to scroll gets old fast.
 
 ## Description
-This script allows the mouse wheel to scroll whatever control is currently under the cursor, even if that window isn't active and/or the control doesn't have focus Examples: background Notepad windows, the Windows Explorer tree, etc.
+This script allows the mouse wheel to scroll whatever control is currently under the cursor, even if that window isn't active and/or the control doesn't have focus. Examples: background Notepad windows, the Windows Explorer tree, etc.
 
 ( *This script isn't magic, if a specific control doesn't respond to the mouse wheel when focused, it won't work with this either.* )
 
