@@ -3,7 +3,7 @@
 # HoverScroll
 Scroll windows and controls under the mouse cursor without having to click them first.
 
-Written in AutoHotkey v1 and built for Ŵindows XP.
+Written in AutoHotkey v1 and built for Windows XP.
 
 ## Why?
 Because Linux distros can do it out of the box and clicking to scroll gets old fast.
